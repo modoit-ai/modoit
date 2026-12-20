@@ -605,12 +605,12 @@ window.openMyPage = async function () {
     historyList.innerHTML = enrollments.map(r => {
       const ts = r.enrolledAt?.toDate ? r.enrolledAt.toDate() : new Date();
       const dateStr = `${ts.getFullYear()}.${String(ts.getMonth()+1).padStart(2,'0')}.${String(ts.getDate()).padStart(2,'0')}`;
-      return `<div class="my-history-item" onclick="goToCourse('${r.courseId}')"><div class="my-history-info"><div class="my-history-title">${r.courseTitle||'(삭제된 강의)'}</div><div class="my-history-meta"><span>${r.category||''}</span><span>${dateStr} 수강신청</span></div></div><div class="my-history-play"><i class="fas fa-play-circle"></i></div></div>`;
+      return `<div class="my-history-item"><div class="my-history-info"><div class="my-history-title">${r.courseTitle||'(삭제된 강의)'}</div><div class="my-history-meta"><span>${r.category||''}</span><span>${dateStr} 수강신청</span></div></div></div>`;
     }).join('');
   }
 };
 window.closeMyPage = function (e) { if (!e || e.target === document.getElementById('myPageModal')) document.getElementById('myPageModal').classList.remove('open'); };
-window.goToCourse = function () { window.location.href = 'class.html'; };
+
 window.selectAvatar = function (id) {
   selectedAvatarId = id;
   document.querySelectorAll('.cls-avatar-option').forEach(el => el.classList.toggle('selected', parseInt(el.dataset.avatarId) === id));

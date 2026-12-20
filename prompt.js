@@ -602,7 +602,7 @@ window.openMyPage = async function () {
       const ts = r.enrolledAt?.toDate ? r.enrolledAt.toDate() : new Date();
       const dateStr = `${ts.getFullYear()}.${String(ts.getMonth()+1).padStart(2,'0')}.${String(ts.getDate()).padStart(2,'0')}`;
       return `
-        <div class="my-history-item" onclick="goToCourse('${r.courseId}')">
+        <div class="my-history-item">
           <div class="my-history-info">
             <div class="my-history-title">${r.courseTitle || '(삭제된 강의)'}</div>
             <div class="my-history-meta">
@@ -610,7 +610,7 @@ window.openMyPage = async function () {
               <span>${dateStr} 수강신청</span>
             </div>
           </div>
-          <div class="my-history-play"><i class="fas fa-play-circle"></i></div>
+          
         </div>`;
     }).join('');
   }
@@ -622,9 +622,7 @@ window.closeMyPage = function (e) {
   }
 };
 
-window.goToCourse = function (courseId) {
-  window.location.href = 'class.html';
-};
+
 
 window.selectAvatar = function (id) {
   selectedAvatarId = id;
