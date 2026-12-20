@@ -1,0 +1,3 @@
+{
+  "buildCommand": "mkdir -p site-output && cp -R index.html prompt.html resource.html reviews.html *.css class.js prompt.js resource.js script.js robots.txt sitemap.xml google*.html naver*.html images site-output/"
+}
