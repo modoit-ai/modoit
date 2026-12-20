@@ -1,1079 +1,547 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>모두잇미래교육진흥협회 | AI·디지털 교육 전문기관 | MFEPA</title>
-  <meta name="description" content="모두잇미래교육진흥협회(MFEPA) - 박옥경 대표강사와 함께하는 챗GPT·제미나이 활용 교육, AI 비즈니스 활용 전문가·AI 스마트폰 활용 전문가·미리캔버스 지도자 자격증 과정 운영. 서울교육청·한화 갤러리아 등 75개+ 기관 출강. 3,000명+ 수료, 만족도 98.5%.">
-  <meta name="keywords" content="AI교육,디지털교육,모두잇,모두잇미래교육진흥협회,MFEPA,AI비즈니스활용전문가,AI스마트폰활용전문가,미리캔버스강사,미리캔버스지도자,ChatGPT교육,챗GPT교육,챗GPT활용,제미나이,제미나이활용,Gemini교육,생성형AI교육,시니어AI교육,디지털소외계층교육,AI자격증,미래교육,박옥경,박옥경강사,AI강사,AI강사양성,디지털리터러시,AI활용교육,미리캔버스공인강사,ChatGPT강의,제미나이강의">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <meta name="author" content="모두잇미래교육진흥협회">
-  <meta name="theme-color" content="#7c3aed">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>모두잇 MODOIT | 2027 기업·기관 AI 교육과 강의 문의</title>
+  <meta name="description" content="기업·공공기관·학교·평생교육기관을 찾아가는 모두잇의 맞춤형 AI·디지털 교육. 생성형 AI 업무 활용, 미리캔버스, 스마트폰 영상, 바이브코딩까지 실습 과정과 출강 사례를 확인하고 강의를 제안하세요.">
+  <meta property="og:title" content="모두잇 | 2027 AI·디지털 교육">
+  <meta property="og:description" content="우리 기관에 맞는 실습 과정과 출강 사례를 살펴보고 강의를 제안하세요.">
   <link rel="canonical" href="https://www.modoit.co.kr/">
-
-  <!-- Open Graph (SNS 공유 최적화) -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="모두잇미래교육진흥협회 | AI·디지털 교육 전문기관">
-  <meta property="og:description" content="박옥경 대표강사와 함께하는 챗GPT·제미나이 AI 교육. AI 비즈니스·스마트폰 활용 전문가, 미리캔버스 지도자 자격증 과정. 75개+ 기관 출강, 3,000명+ 수료.">
   <meta property="og:url" content="https://www.modoit.co.kr/">
-  <meta property="og:image" content="https://www.modoit.co.kr/images/logo.png">
-  <meta property="og:site_name" content="모두잇미래교육진흥협회">
+  <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
-
-  <!-- Twitter Card -->
+  <meta property="og:site_name" content="모두잇 MODOIT">
+  <meta property="og:image" content="https://www.modoit.co.kr/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="모두잇 2027 AI·디지털 교육 안내. 강의 장면은 AI 연출 이미지입니다.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="모두잇미래교육진흥협회 | AI·디지털 교육 전문기관">
-  <meta name="twitter:description" content="AI 비즈니스·스마트폰 활용 전문가, 미리캔버스 지도자 자격증 과정. 시니어·소외계층 맞춤 AI 교육.">
-  <meta name="twitter:image" content="https://www.modoit.co.kr/images/logo.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="images/logo.png">
-  <link rel="apple-touch-icon" href="images/logo.png">
-
-  <!-- 네이버 검색 등록 (발급 후 content 값 교체) -->
-  <!-- <meta name="naver-site-verification" content="여기에_인증코드_입력"> -->
-  <!-- 구글 서치 콘솔 (발급 후 content 값 교체) -->
-  <!-- <meta name="google-site-verification" content="여기에_인증코드_입력"> -->
-
-  <!-- JSON-LD 구조화 데이터: 교육기관 -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
-    "name": "모두잇미래교육진흥협회",
-    "alternateName": ["MFEPA", "모두잇", "Modoit Future Education Promotion Association"],
-    "url": "https://www.modoit.co.kr",
-    "logo": "https://www.modoit.co.kr/images/logo.png",
-    "image": "https://www.modoit.co.kr/images/og-image.png",
-    "description": "AI·디지털 교육으로 세대 간 기술 격차를 해소하고 포용적 미래 사회를 만드는 교육 전문기관. AI 비즈니스 활용 전문가, AI 스마트폰 활용 전문가, 미리캔버스 지도자 자격증 과정을 운영합니다.",
-    "foundingDate": "2024",
-    "telephone": "+82-10-9376-8061",
-    "email": "anais0305@naver.com",
-    "sameAs": [
-      "https://www.youtube.com/@sujung_world",
-      "https://www.instagram.com/sujung_world/",
-      "https://blog.naver.com/sujung_world",
-      "https://www.threads.com/@sujung_world"
-    ],
-    "founder": {
-      "@type": "Person",
-      "name": "박옥경",
-      "alternateName": ["박옥경강사", "박옥경 대표"],
-      "jobTitle": "협회장·대표강사",
-      "description": "챗GPT·제미나이 등 생성형 AI 교육 전문가. 미리캔버스 공인 강사 1기, CEO저널 AI 칼럼리스트, 서울교육청 교육 연수 전문가. 한화 갤러리아 전국 특강, 서울교육청 3년 연속 특강 등 75개+ 기관 출강.",
-      "knowsAbout": ["ChatGPT 교육", "챗GPT 활용", "제미나이 활용", "Gemini AI", "미리캔버스", "AI 비즈니스", "시니어 AI 교육"],
-      "sameAs": [
-        "https://www.youtube.com/@sujung_world",
-        "https://www.instagram.com/sujung_world/",
-        "https://blog.naver.com/sujung_world"
-      ]
+    "name": "모두잇",
+    "alternateName": "MODOIT",
+    "description": "기업과 공공기관, 학교, 평생교육기관을 위한 AI·디지털 실습 교육",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "강의 문의",
+      "telephone": "+82-10-9376-8061",
+      "email": "anais0305@naver.com",
+      "availableLanguage": "ko"
     },
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "AI·디지털 교육 자격증 프로그램",
-      "itemListElement": [
-        {
-          "@type": "Course",
-          "name": "AI 비즈니스 활용 전문가 (1급/2급)",
-          "description": "챗GPT(ChatGPT), 제미나이(Gemini) 등 생성형 AI를 업무에 전략적으로 활용하는 실무 중심 자격증 과정. 박옥경 대표강사 직강.",
-          "provider": {"@type": "Organization", "name": "모두잇미래교육진흥협회"},
-          "educationalLevel": "전문가",
-          "teaches": ["챗GPT 활용", "제미나이 활용", "생성형 AI 비즈니스", "콘텐츠 마케팅", "AI 프롬프트 작성"]
-        },
-        {
-          "@type": "Course",
-          "name": "AI 스마트폰 활용 전문가 (1급/2급)",
-          "description": "스마트폰 기반 AI 도구를 활용한 숏폼 영상·콘텐츠 제작 전문 자격증 과정",
-          "provider": {"@type": "Organization", "name": "모두잇미래교육진흥협회"},
-          "educationalLevel": "전문가",
-          "teaches": ["숏폼 영상 제작", "AI 편집 도구", "모바일 콘텐츠 제작"]
-        },
-        {
-          "@type": "Course",
-          "name": "미리캔버스 지도자 과정 (1급/2급)",
-          "description": "미리캔버스와 생성형 AI를 결합한 디자인 콘텐츠 제작 역량을 갖춘 지도자 양성 자격증 과정",
-          "provider": {"@type": "Organization", "name": "모두잇미래교육진흥협회"},
-          "educationalLevel": "지도자",
-          "teaches": ["미리캔버스 활용", "AI 디자인", "콘텐츠 제작 지도"]
-        }
-      ]
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "bestRating": "5",
-      "ratingCount": "3000"
-    },
-    "areaServed": {
-      "@type": "Country",
-      "name": "대한민국"
-    },
-    "knowsAbout": ["인공지능 교육", "디지털 리터러시", "시니어 AI 교육", "미리캔버스", "ChatGPT", "챗GPT", "제미나이", "Gemini", "생성형 AI", "디지털 소외계층 교육", "AI 자격증", "AI 강사 양성", "AI 비즈니스 활용"]
+    "sameAs": ["https://www.youtube.com/@sujung_world","https://blog.naver.com/sujung_world","https://www.instagram.com/sujung_world/"]
   }
   </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css?v=20260511">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="assets/modoit.png">
+  <link rel="preload" href="assets/lecture.webp" as="image">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="inquiry.js"></script>
+  <script defer src="archive-snapshot.js"></script>
+  <script defer src="records.js"></script>
 </head>
-<body>
-
-  <!-- Floating Particles Background -->
-  <canvas id="particles" class="particles-canvas"></canvas>
-
-  <!-- Navigation -->
-  <nav class="nav" id="nav">
-    <div class="nav-container">
-      <a href="/" class="nav-logo">
-        <img src="images/logo.png" alt="MFEPA 로고">
-        <span class="nav-brand">MFEPA</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">협회소개</a></li>
-        <li><a href="#programs">프로그램</a></li>
-        <li><a href="#instructors">강사진</a></li>
-        <li><a href="#stats">성과</a></li>
-        <li><a href="#partners">협력기관</a></li>
-        <li><a href="https://blog.naver.com/sujung_world" target="_blank" rel="noopener">출강기록</a></li>
-        <li><a href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener">AI 교실</a></li>
-        <li><a href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener" class="nav-youtube"><i class="fab fa-youtube"></i> 유튜브</a></li>
-        <li><a href="reviews.html">후기</a></li>
-        <li><a href="#contact" class="nav-cta">문의하기</a></li>
-      </ul>
+<body id="top">
+<a class="skip" href="#main">본문으로 이동</a>
+<header class="mast">
+  <div class="frame topbar">
+    <a class="brand" href="#top"><img src="assets/modoit.png" width="510" height="267" alt="모두잇 MODOIT"></a>
+    <nav id="nav" aria-label="메인 메뉴">
+      <a href="#about">회사 소개</a>
+      <a href="#partners">협력기관</a>
+      <a href="#programs">교육 프로그램</a>
+      <a href="#records">출강 기록</a>
+      <a href="#people">강사진</a>
+      <a href="#library">실습 자료실</a>
+      <a href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener" class="school">모두잇 AI교실</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#contact">강의 문의</a>
+    </nav>
+    <a class="btn add mast-cta" href="#contact" data-topic="맞춤 강의 상담">강의 제안하기</a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-label="모두잇 교육 소개">
+    <div class="slides">
+      <img data-caption="AI 연출 이미지" src="assets/lecture.webp" width="1672" height="941" alt="강사가 청중에게 설명하는 모습을 AI로 연출한 이미지" fetchpriority="high" class="current">
+      <img data-caption="실습 수업 안내" class="workshop" src="assets/class-workshop.webp" width="966" height="604" alt="강사가 실습실 앞에서 화면에 띄운 QR 코드를 안내하는 모습" aria-hidden="true">
+      <img data-caption="생성형 AI 강의" class="ai-class" src="assets/class-ai.webp" width="1407" height="921" alt="강사가 딥시크와 오픈AI의 차이를 설명하는 모습" aria-hidden="true">
     </div>
-  </nav>
-
-  <!-- Hero Section - Immersive Full Screen -->
-  <section class="hero" id="hero">
-    <canvas id="heroCanvas" class="hero-canvas"></canvas>
-    <div class="hero-bg-effects">
-      <div class="hero-orb hero-orb-1"></div>
-      <div class="hero-orb hero-orb-2"></div>
-      <div class="hero-orb hero-orb-3"></div>
-      <div class="hero-grid-lines"></div>
-    </div>
-    <!-- Animated Rings -->
-    <div class="hero-rings">
-      <div class="hero-ring ring-1"></div>
-      <div class="hero-ring ring-2"></div>
-      <div class="hero-ring ring-3"></div>
-    </div>
-    <!-- Mouse Glow Follower -->
-    <div class="hero-mouse-glow" id="heroMouseGlow"></div>
-
-    <!-- Floating AI Brand Badges -->
-    <div class="ai-badge afb-chatgpt">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-      <span>ChatGPT</span>
-    </div>
-    <div class="ai-badge afb-gemini">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 1L14.1 8.9L22 12L14.1 15.1L12 23L9.9 15.1L2 12L9.9 8.9Z"/></svg>
-      <span>Gemini</span>
-    </div>
-    <div class="ai-badge afb-grok">
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      <span>Grok</span>
-    </div>
-
-    <!-- Subtle Geometric Accents -->
-    <div class="geo-accent geo-1"></div>
-    <div class="geo-accent geo-2"></div>
-    <div class="geo-accent geo-3"></div>
-    <div class="geo-accent geo-4"></div>
-
-    <!-- Central Glow Behind Text -->
-    <div class="hero-center-glow"></div>
-
-    <div class="hero-center">
-      <div class="hero-chip">
-        <span class="hero-chip-dot"></span>
-        <span>AI Education Experts</span>
+    <div class="frame stage">
+      <div class="controls">
+        <span id="caption">AI 연출 이미지</span>
+        <div class="switches" role="group" aria-label="장면 선택">
+          <button aria-label="첫 장면, AI 연출 이미지" aria-pressed="true">01</button>
+          <button aria-label="두 번째 장면, 실습 수업 안내" aria-pressed="false">02</button>
+          <button aria-label="세 번째 장면, 생성형 AI 강의" aria-pressed="false">03</button>
+        </div>
+        <button id="play" aria-label="자동 전환 일시정지"><i></i></button>
       </div>
-      <h1 class="hero-title">
-        <span class="hero-title-line">미래교육으로</span>
-        <span class="hero-title-line hero-title-gradient">모두를 잇습니다</span>
-      </h1>
-      <p class="hero-desc">
-        챗GPT·제미나이 등 생성형 AI 교육을 통해<br>
-        세대와 기술의 격차를 연결합니다
-      </p>
-      <div class="hero-actions">
-        <a href="#programs" class="btn btn-glow">
-          <span>프로그램 둘러보기</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn btn-glass-hero">
-          <i class="fas fa-headset"></i>
-          <span>상담 신청</span>
-        </a>
-      </div>
-      <!-- Inline Stats -->
-      <div class="hero-inline-stats">
-        <div class="hero-stat">
-          <strong>3,000+</strong>
-          <span>수료생</span>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat">
-          <strong>75+</strong>
-          <span>협력기관</span>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat">
-          <strong>98.5%</strong>
-          <span>만족도</span>
-        </div>
-        <div class="hero-stat-divider"></div>
-        <div class="hero-stat">
-          <strong>4.9/5</strong>
-          <span>평균 평점</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll Indicator -->
-    <div class="hero-scroll-indicator">
-      <div class="scroll-line"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
-
-  <!-- About Section - Bento Grid -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-sparkles"></i> About Us</span>
-        <h2 class="section-title">기술을 넘어<br><span class="gradient-text">가능성을 연결</span>합니다</h2>
-      </div>
-      <div class="bento-grid">
-        <div class="bento-card bento-large">
-          <div class="bento-glow"></div>
-          <div class="bento-card-img">
-            <img src="images/강의사진1.jpg" alt="사명">
-          </div>
-          <h3>사명</h3>
-          <p>시니어, 디지털 소외계층 등 다양한 학습자를 위한 맞춤형 AI·디지털 교육을 설계하여 기술 접근성의 격차를 해소하고, 포용적 디지털 사회 구현에 기여합니다.</p>
-        </div>
-        <div class="bento-card">
-          <div class="bento-glow"></div>
-          <div class="bento-card-img">
-            <img src="images/강의사진4.jpg" alt="비전">
-          </div>
-          <h3>비전</h3>
-          <p>AI 리터러시 확산을 통해 누구나 디지털 전환 시대에 주체적으로 참여하는 사회를 만듭니다.</p>
-        </div>
-        <div class="bento-card">
-          <div class="bento-glow"></div>
-          <div class="bento-card-img">
-            <img src="images/강의사진5.jpg" alt="목표">
-          </div>
-          <h3>목표</h3>
-          <p>체계적 커리큘럼과 자격 인증 시스템으로 실질적인 디지털 역량을 갖춘 인재를 양성합니다.</p>
+      <div class="hero-content">
+        <p class="label">MODOIT · AI &amp; DIGITAL EDUCATION</p>
+        <h1>배운 그날, 내 일에 쓰는<br><strong>AI·디지털 교육, 모두잇</strong></h1>
+        <div class="actions">
+          <a class="btn add" href="#contact">2027 강의 문의</a>
+          <a class="btn add" href="#programs">교육 프로그램</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Press / Media Section -->
-  <section class="section section-press" id="press">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-newspaper"></i> Media</span>
-        <h2 class="section-title">언론 <span class="gradient-text">보도</span></h2>
-        <p class="section-subtitle">주요 언론이 주목한 모두잇미래교육진흥협회의 활동</p>
-      </div>
-      <div class="press-grid">
-        <a href="https://www.ceojhn.com/news/articleView.html?idxno=9215" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">인터뷰</span> CEO저널</div>
-          <h4>박옥경 모두잇 대표, 모두잇미래교육진흥협회장</h4>
-          <p>"AI·디지털 교육이라면 '모두잇'... 기술은 차별하는 벽이 아니라, 더 높은 곳으로 올라가는 사다리"</p>
-          <span class="press-date">2026.01.06</span>
-        </a>
-        <a href="https://www.sj-ccnews.com/news/articleView.html?idxno=55211" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">사회공헌</span> 세종충청뉴스</div>
-          <h4>대전 서구, 모두잇미래교육진흥협회로부터 성금 200만 원 전달받아</h4>
-          <p>지역사회 나눔 실천과 교육 기관의 사회적 책임을 보여주는 기부 활동</p>
-          <span class="press-date">2025.12</span>
-        </a>
-        <a href="https://www.ceojhn.com/news/articleView.html?idxno=8802" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">교육</span> CEO저널</div>
-          <h4>모두잇, 'AI'·'메타버스'로 '드라마 만들기' 수업 성료</h4>
-          <p>AI와 메타버스 기술을 활용한 창의적 교육 프로그램 운영 사례</p>
-          <span class="press-date">2025</span>
-        </a>
-        <a href="http://www.kmedia-news.com/news/articleView.html?idxno=9332" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">출간</span> 한국미디어창업뉴스</div>
-          <h4>"미리캔버스와 챗GPT로 일잘러 되기" 출간</h4>
-          <p>실무 중심 AI 활용서 출간으로 교육 콘텐츠 전문성 입증</p>
-          <span class="press-date">2025</span>
-        </a>
-        <a href="https://www.kfenews.co.kr/news/articleView.html?idxno=608480" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">행사</span> 한국금융경제신문</div>
-          <h4>MKYU 디지털튜터협회, 창립 1주년 기념식 및 임시총회 개최</h4>
-          <p>디지털 교육 생태계 확대를 위한 협회 간 연대와 성장</p>
-          <span class="press-date">2024</span>
-        </a>
-        <a href="http://www.kmedia-news.com/news/articleView.html?idxno=9331" target="_blank" rel="noopener" class="press-card">
-          <div class="press-source"><span class="press-badge">특강</span> 한국미디어창업뉴스</div>
-          <h4>모두잇미래교육진흥협회, 단국대 대학원생 대상 특강 성료</h4>
-          <p>메타버스와 4차 산업혁명 교육 주제로 대학 기관 연계 특강 진행</p>
-          <span class="press-date">2025</span>
-        </a>
-      </div>
-      <div class="press-cta">
-        <a href="https://www.ceojhn.com/news/articleList.html?sc_area=A&view_type=sm&sc_word=%EB%B0%95%EC%98%A5%EA%B2%BD" target="_blank" rel="noopener" class="btn btn-outline-purple">
-          <i class="fas fa-pen-nib"></i>
-          <span>CEO저널 AI 칼럼 더 보기</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
+  <section class="frame intro" id="about" aria-labelledby="about-title">
+    <div class="intro-grid">
+      <div class="acro" aria-hidden="true" data-enter><b>L</b>earn<br><b>M</b>ake<br><b>A</b>pply</div>
+      <div>
+        <h2 id="about-title" data-enter>미래교육으로 <strong>모두를 잇습니다.</strong></h2>
+        <p data-enter>모두잇은 기업과 공공기관, 학교와 지역사회에서 AI·디지털 교육을 진행합니다. 직장인은 회의 메모로 보고서를 쓰고, 소상공인은 자기 상품의 상세페이지를 만듭니다. 수업을 마친 뒤에도 혼자 다시 해 볼 수 있도록, 참여자의 일에서 실습 주제를 찾습니다.</p>
+        <a data-enter class="line-link download" href="modoit-2027.pdf" download="모두잇_2027_강의안내서.pdf">2027 강의 안내서 <span>PDF</span></a>
       </div>
     </div>
+    <div id="stats" class="period" data-enter><strong>박옥경 대표강사 누적 교육 실적</strong><span>2021년부터 2026년 12월 20일까지</span></div>
+    <dl class="metrics" data-enter>
+      <div><dt>강의 횟수</dt><dd>945<small>회 이상</small></dd></div>
+      <div><dt>누적 수강 인원</dt><dd>6,161<small>명 이상</small></dd></div>
+      <div><dt>출강처</dt><dd>91<small>곳 이상</small></dd></div>
+    </dl>
+    <details class="partners" data-enter>
+      <summary><span>출강처 <strong>91곳</strong>과 집계 기준 보기</span><i class="plus"></i></summary>
+      <p>모두잇이 공개한 누적 실적에 이후 출강부와 강의 후기에서 확인한 실적을 더했습니다. 수강 인원은 재수강을 포함한 연인원입니다. 같은 기관은 여러 번 방문해도 한 곳으로 세었고, 진행 여부가 불분명한 일정은 제외했습니다.</p>
+      <ul><li>MKYU 디지털튜터협회</li><li>가평교육지원청</li><li>가평초등학교</li><li>경기테크노파크 · 경기지식재산센터</li><li>경주시평생교육사협회</li><li>공주도서관</li><li>공주시 월송동 행정복지센터</li><li>공주시청</li><li>국가데이터처</li><li>국민권익위원회 청렴연수원</li><li>군산상공회의소</li><li>규암농협</li><li>남대전농협</li><li>남양주농업기술센터</li><li>노은도서관</li><li>논산중학교</li><li>단국대학교</li><li>당진농업기술센터</li><li>대덕대학교</li><li>대전 NGO 지역아동센터</li><li>대전 안산도서관</li><li>대전 중구청</li><li>대전관저초등학교</li><li>대전내동중학교</li><li>대전동부지역아동센터</li><li>대전맹학교</li><li>대전사회서비스원</li><li>대전상공회의소</li><li>대전시민대학</li><li>대전신용보증재단</li><li>대전육아종합지원센터</li><li>대전일자리경제진흥원</li><li>대전청년내일재단</li><li>대전학생교육문화원</li><li>대전호수초등학교</li><li>대한장애인체육회</li><li>동북지방데이터청</li><li>둔산도서관</li><li>롯데마트 대덕점 문화센터</li><li>롯데백화점 동탄점 문화센터</li><li>모두의연구소 대전</li><li>별똥별과학도서관</li><li>보령도서관</li><li>봉명초등학교</li><li>부여노인종합복지관</li><li>부여도서관</li><li>부여쌘뽈여자중학교</li><li>서산성봉학교</li><li>서울특별시교육청 교육연수원</li><li>선린대학교</li><li>성북구도시관리공단</li><li>세종 글벗유치원</li><li>세종특별자치시교육청 평생교육원</li><li>소하중학교</li><li>수원교육지원청</li><li>수원시 장안구청</li><li>수원시 팔달구청</li><li>아산시 평생학습관</li><li>어은책마을작은도서관</li><li>예산도서관</li><li>유구도서관</li><li>유소년교육연구소</li><li>음성군 금빛평생학습관</li><li>전민평생학습센터</li><li>전북혜화학교</li><li>정림종합사회복지관</li><li>제주환경교육네트워크</li><li>지식크래파스</li><li>청양군청소년문화의집 · 방과후아카데미</li><li>청양도서관</li><li>충남광역정신건강복지센터</li><li>충남교육청 남부평생교육원</li><li>충남대학교 평생교육원</li><li>충남자원봉사센터</li><li>충남평생교육인재육성진흥원</li><li>충북단재교육연수원</li><li>충청남도교육청 평생교육원</li><li>충청북도자치연수원</li><li>충현중학교</li><li>푸른숲공동체 청소년활동지원센터</li><li>프로보에듀</li><li>학하동주민자치센터</li><li>한국개발연구원 KDI</li><li>한국교원대학교</li><li>한국장애인고용공단 구로디지털훈련센터</li><li>한국특허전략개발원</li><li>한국환경공단</li><li>한화갤러리아 문화센터</li><li>행복한우리복지관</li><li>홈플러스 동대전점 문화센터</li><li>홍산중학교</li></ul>
+    </details>
   </section>
 
-  <!-- Programs Section - Horizontal Scroll Cards -->
-  <section class="section section-gradient" id="programs">
-    <div class="container">
-      <div class="section-header section-header-light">
-        <span class="section-chip section-chip-light"><i class="fas fa-graduation-cap"></i> Programs</span>
-        <h2 class="section-title">자격증 & 교육 프로그램</h2>
-        <p class="section-subtitle">현장 중심 커리큘럼과 자격 인증으로 검증된 AI 전문 역량을 완성합니다.</p>
+  <section class="partner-section" id="partners" aria-labelledby="partners-title">
+    <div class="frame">
+      <div class="section-head">
+        <div>
+          <p class="label" data-enter>Partners</p>
+          <h2 id="partners-title" data-enter>함께한 <strong>협력기관</strong></h2>
+        </div>
+        <p class="partner-total" data-enter>누적 <strong>69</strong>곳</p>
       </div>
-      <div class="programs-showcase">
-
-        <div class="program-card-v2">
-          <div class="program-card-bg"></div>
-          <div class="program-number">01</div>
-          <div class="program-img">
-            <img src="images/강의사진6.jpg" alt="AI 비즈니스 활용 전문가">
-          </div>
-          <div class="program-body">
-            <div class="program-level">1급 / 2급</div>
-            <h3>AI 비즈니스 활용 전문가</h3>
-            <p>챗GPT(ChatGPT), 제미나이(Gemini) 등 생성형 AI를 업무에 전략적으로 활용하는 실무 중심 과정입니다.</p>
-            <ul class="program-tags">
-              <li>챗GPT</li>
-              <li>제미나이</li>
-              <li>콘텐츠 마케팅</li>
-              <li>실무 프로젝트</li>
-            </ul>
-            <a href="https://blog.naver.com/sujung_world/223932309503" target="_blank" rel="noopener" class="program-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-        <div class="program-card-v2">
-          <div class="program-card-bg"></div>
-          <div class="program-number">02</div>
-          <div class="program-img">
-            <img src="images/강의사진3.jpg" alt="AI 스마트폰 활용 전문가">
-          </div>
-          <div class="program-body">
-            <div class="program-level">1급 / 2급</div>
-            <h3>AI 스마트폰 활용 전문가</h3>
-            <p>스마트폰 기반 AI 도구를 활용한 숏폼 영상·콘텐츠 제작 전문 과정입니다.</p>
-            <ul class="program-tags">
-              <li>숏폼 영상</li>
-              <li>AI 편집 도구</li>
-              <li>콘텐츠 제작</li>
-            </ul>
-            <a href="https://blog.naver.com/sujung_world/223973718742" target="_blank" rel="noopener" class="program-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-        <div class="program-card-v2">
-          <div class="program-card-bg"></div>
-          <div class="program-number">03</div>
-          <div class="program-img">
-            <img src="images/program-miricanvas.jpeg" alt="미리캔버스 지도자 과정">
-          </div>
-          <div class="program-body">
-            <div class="program-level">1급 / 2급</div>
-            <h3>미리캔버스 지도자 과정</h3>
-            <p>미리캔버스와 생성형 AI를 결합한 디자인 콘텐츠 제작 역량을 갖춘 지도자를 양성합니다.</p>
-            <ul class="program-tags">
-              <li>미리캔버스</li>
-              <li>AI 디자인</li>
-              <li>지도자 자격</li>
-            </ul>
-            <a href="https://blog.naver.com/sujung_world/224075996224" target="_blank" rel="noopener" class="program-link">자세히 보기 <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- YouTube Latest Video Section -->
-  <section class="section section-youtube" id="youtube">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fab fa-youtube"></i> YouTube</span>
-        <h2 class="section-title">공식 <span class="gradient-text">유튜브</span></h2>
-        <p class="section-subtitle">모두잇미래교육진흥협회의 최신 강의 영상을 만나보세요</p>
-      </div>
-      <div class="youtube-latest-wrap">
-        <div class="youtube-embed-box">
-          <iframe id="youtubeLatestFrame" src="" title="최신 유튜브 영상" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-          <div class="youtube-loading" id="youtubeLoading"><i class="fab fa-youtube"></i><span>영상 불러오는 중...</span></div>
-        </div>
-        <div class="youtube-info" id="youtubeInfo">
-          <p class="youtube-video-title" id="youtubeTitle"></p>
-          <a href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener" class="btn btn-youtube-channel">
-            <i class="fab fa-youtube"></i>
-            <span>채널 전체 보기</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Instructors Section - Modern Grid with Featured Leader -->
-  <section class="section" id="instructors">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-chalkboard-user"></i> Instructors</span>
-        <h2 class="section-title">전문 <span class="gradient-text">강사진</span></h2>
-        <p class="section-subtitle">풍부한 현장 경험과 전문 자격을 갖춘 강사진이 교육을 이끕니다.</p>
-      </div>
-
-      <!-- Featured Instructor -->
-      <div class="instructor-hero">
-        <div class="instructor-hero-image">
-          <img src="images/park-okkyung.png" alt="박옥경">
-          <div class="instructor-hero-ring"></div>
-        </div>
-        <div class="instructor-hero-info">
-          <span class="instructor-hero-badge"><i class="fas fa-crown"></i> 협회장 · 대표강사</span>
-          <h3>박옥경</h3>
-          <ul class="instructor-hero-career">
-            <li>모두잇(주) 대표</li>
-            <li>모두잇미래교육진흥협회 대표</li>
-            <li>미리캔버스 공인 강사 1기</li>
-            <li>CEO저널 AI 칼럼리스트</li>
-            <li>서울교육청 교육 연수 전문가</li>
+      <div class="partner-list" id="partner-list">
+        <div>
+          <h3>교육청·학교·대학 <span>17곳</span></h3>
+          <ul>
+            <li>서울특별시교육청</li>
+            <li>충청남도교육청</li>
+            <li>대전교육청</li>
+            <li>수원교육지원청</li>
+            <li>서울교육청 교육연수원</li>
+            <li>충청남도교육청 남부평생교육원</li>
+            <li>충북단재교육연수원</li>
+            <li>대전학생교육문화원</li>
+            <li>단국대학교</li>
+            <li>충남대학교</li>
+            <li>대전대학교</li>
+            <li>충남대학교 소프트웨어 사업단</li>
+            <li>충남대학교 평생교육원</li>
+            <li>대전호수초등학교</li>
+            <li>홍산중학교</li>
+            <li>함평 충현중학교</li>
+            <li>쌘뽈여자중학교</li>
           </ul>
-          <div class="instructor-hero-tags">
-            <span>AI 비즈니스</span>
-            <span>AI 스마트폰 활용</span>
-            <span>AI 영상 제작</span>
-            <span>시니어 교육</span>
-            <span>미리캔버스 공인강사</span>
-          </div>
-          <div class="instructor-hero-lectures">
-            <h4><i class="fas fa-microphone-lines"></i> 주요 강의</h4>
-            <ul>
-              <li>한화 갤러리아 전국 특강</li>
-              <li>서울교육청 교육 연수원 3년 연속 특강</li>
-              <li>관공서 및 교육청 기관 특강 다수</li>
-            </ul>
-          </div>
+        </div>
+        <div>
+          <h3>공공기관·지자체 <span>17곳</span></h3>
+          <ul>
+            <li>KDI 한국개발연구원</li>
+            <li>국민권익위원회 청렴연수원</li>
+            <li>충북자치연수원</li>
+            <li>대전 선거관리위원회</li>
+            <li>경기지식재산센터</li>
+            <li>신용보증재단</li>
+            <li>대전 신용보증재단</li>
+            <li>대전일자리경제진흥원</li>
+            <li>대전청년내일센터</li>
+            <li>충남인재육성진흥원</li>
+            <li>충청북도자원봉사센터</li>
+            <li>음성군 평생학습관</li>
+            <li>남양주농업기술센터</li>
+            <li>수원 장안구청</li>
+            <li>수원 팔달구청</li>
+            <li>안산시청</li>
+            <li>공주시청</li>
+          </ul>
+        </div>
+        <div>
+          <h3>기업·단체 <span>17곳</span></h3>
+          <ul>
+            <li>한화 갤러리아</li>
+            <li>롯데백화점</li>
+            <li>롯데마트 대덕점</li>
+            <li>농협중앙회</li>
+            <li>남대전농협</li>
+            <li>대한장애인체육회</li>
+            <li>한국능률협회</li>
+            <li>(주)미리캔버스</li>
+            <li>모두의연구소</li>
+            <li>CEO저널</li>
+            <li>프로보에듀</li>
+            <li>지식 크레파스</li>
+            <li>유소년교육연구소</li>
+            <li>제주환경교육네트워크</li>
+            <li>부천시장애인부모회</li>
+            <li>썬스퀘어 웰니스센터&amp;키친</li>
+            <li>공간 CCC</li>
+          </ul>
+        </div>
+        <div>
+          <h3>지역사회·도서관 <span>18곳</span></h3>
+          <ul>
+            <li>대전시민대학</li>
+            <li>부여노인종합복지관</li>
+            <li>정림사회복지관</li>
+            <li>대전 보육지원센터</li>
+            <li>대전 육아종합지원센터</li>
+            <li>대전 NGO 지역아동센터</li>
+            <li>청양군청소년<wbr>방과후아카데미</li>
+            <li>공주도서관</li>
+            <li>예산도서관</li>
+            <li>부여도서관</li>
+            <li>보령도서관</li>
+            <li>유구도서관</li>
+            <li>청양도서관</li>
+            <li>정일도서관</li>
+            <li>평택도서관</li>
+            <li>어은책마을 도서관</li>
+            <li>노은 작은도서관</li>
+            <li>진산 도서관</li>
+          </ul>
         </div>
       </div>
+      <button class="partner-toggle" type="button" aria-controls="partner-list" aria-expanded="true" hidden>
+        <span>협력기관 접기</span>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="m3 6 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </section>
 
-      <!-- Instructor Grid -->
-      <div class="instructors-grid-v2">
-        <div class="instructor-card-v2">
-          <img src="images/shim-sukkyung.png" alt="심숙경">
-          <div class="instructor-card-info">
-            <h4>심숙경</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-            <div class="instructor-venues">
-              <span>국립부경대학교 미래교육원</span>
-              <span>오륙도인생후반전지원센터</span>
-            </div>
-          </div>
+  <section class="frame block" id="programs" aria-labelledby="program-title">
+    <div class="section-head">
+      <div><p class="label" data-enter>Programs</p><h2 id="program-title" data-enter>우리 기관에 맞는 <strong>AI 수업</strong></h2></div>
+      <p data-enter>교육 대상을 선택하고 강의별 실습 순서와 결과물을 확인하세요.</p>
+    </div>
+    <div class="filters" role="group" aria-label="교육 대상별 과정 보기" data-enter>
+      <button aria-pressed="true" data-group="all">전체</button>
+      <button aria-pressed="false" data-group="work">기업·공공기관</button>
+      <button aria-pressed="false" data-group="biz">소상공인</button>
+      <button aria-pressed="false" data-group="teach">교원·강사</button>
+      <button aria-pressed="false" data-group="career">대학·청년</button>
+      <button aria-pressed="false" data-group="life">평생교육·시니어</button>
+    </div>
+    <span class="sr" id="filter-status" role="status"></span>
+    <div class="courses" data-enter>
+      <details data-groups="work career" name="courses">
+        <summary><span class="category">WORK</span><h3>AI로 정리하는 회의록과 보고서</h3><span class="outcome">핵심 요약과 담당자별 실행 계획이 담긴 보고서</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>기업·공공기관 실무자, 취업 준비생</p><p><b>준비물</b>PC, ChatGPT 또는 Gemini</p></div>
+          <div><b>실습 예시</b><ol><li>회의 메모에서 결정 사항과 미정인 사안을 구분합니다.</li><li>읽는 사람과 보고 목적을 지정해 한 장짜리 보고서를 만듭니다.</li><li>원본과 대조해 날짜, 수치, 담당자를 확인합니다.</li></ol></div>
+          <a class="btn add" data-topic="AI로 정리하는 회의록과 보고서" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/joo-eunji.png" alt="주은지">
-          <div class="instructor-card-info">
-            <h4>주은지</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-            <div class="instructor-venues">
-              <span>원광대학교 평생교육원</span>
-              <span>논산시청</span>
-            </div>
-          </div>
+      </details>
+      <details data-groups="work teach career" name="courses">
+        <summary><span class="category">CODEX</span><h3>코덱스 활용법</h3><span class="outcome">기관별로 다시 쓰는 강의 제안서와 수업 계획서</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>교육 담당자, 교원·강사, 대학생</p><p><b>준비물</b>PC, 코덱스(Codex), 예시 강의 자료</p></div>
+          <div><b>실습 예시</b><ol><li>코덱스에서 실습 폴더를 열고 교육 대상과 강의 시간을 알려 줍니다.</li><li>기존 강의 자료를 바탕으로 제안서와 시간대별 수업 계획서를 만듭니다.</li><li>대상과 시간을 바꿔 다시 작성하고 두 문서의 일정과 준비물을 대조합니다.</li></ol></div>
+          <a class="btn add" data-topic="코덱스 활용법" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/park-haekyung.png" alt="박해경">
-          <div class="instructor-card-info">
-            <h4>박해경</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-            <div class="instructor-venues">
-              <span>부산중앙도서관</span>
-              <span>부산시립구포도서관</span>
-            </div>
-          </div>
+      </details>
+      <details data-groups="work biz career" name="courses">
+        <summary><span class="category">CLAUDE CODE</span><h3>클로드 코드 활용법</h3><span class="outcome">마감일과 진행 상황을 한눈에 보는 업무 대시보드</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>기업·공공기관 실무자, 소상공인, 대학생</p><p><b>준비물</b>PC, 클로드 코드(Claude Code), 예시 업무 목록</p></div>
+          <div><b>실습 예시</b><ol><li>샘플 업무 목록에서 담당자, 마감일, 진행 상태를 확인합니다.</li><li>클로드 코드에 이번 주 마감 업무를 모아 보는 화면을 요청합니다.</li><li>직접 상태를 바꾸고 필터를 적용해 화면에 표시된 건수가 원본과 맞는지 확인합니다.</li></ol></div>
+          <a class="btn add" data-topic="클로드 코드 활용법" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/park-miyoung.png" alt="박미영">
-          <div class="instructor-card-info">
-            <h4>박미영</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="work teach career biz" name="courses">
+        <summary><span class="category">DESIGN</span><h3>미리캔버스와 AI로 만드는 발표자료</h3><span class="outcome">발표 흐름에 맞춰 편집한 프레젠테이션</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>기획·홍보 담당자, 교원, 대학생</p><p><b>준비물</b>PC, 생성형 AI와 미리캔버스</p></div>
+          <div><b>실습 예시</b><ol><li>청중에게 전할 한 문장을 정하고 발표 목차를 만듭니다.</li><li>슬라이드마다 제목과 근거를 짝지어 배치합니다.</li><li>미리캔버스에서 글자 크기와 사진을 조정하고 발표합니다.</li></ol></div>
+          <a class="btn add" data-topic="미리캔버스와 AI로 만드는 발표자료" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/heo-sujeong.png" alt="허수정">
-          <div class="instructor-card-info">
-            <h4>허수정</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="biz work" name="courses">
+        <summary><span class="category">MARKETING</span><h3>우리 상품 상세페이지와 카드뉴스</h3><span class="outcome">상품 소개 페이지와 SNS용 카드뉴스</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>소상공인, 중소기업 마케팅 담당자</p><p><b>준비물</b>PC, 제품 사진과 소개 자료, 미리캔버스</p></div>
+          <div><b>실습 예시</b><ol><li>고객이 가장 궁금해할 질문과 상품의 장점을 연결합니다.</li><li>AI로 소개 문구와 이미지 초안을 만들고 실제 상품과 비교합니다.</li><li>미리캔버스에서 상세페이지를 편집하고 카드뉴스로 줄여 봅니다.</li></ol></div>
+          <a class="btn add" data-topic="우리 상품 상세페이지와 카드뉴스" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/choi-kyobin.png" alt="최교빈">
-          <div class="instructor-card-info">
-            <h4>최교빈</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="teach career" name="courses">
+        <summary><span class="category">TEACHING</span><h3>AI 수업 설계와 강의 시연</h3><span class="outcome">수업 계획서, 활동지, 복습 퀴즈</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>교원, 예비 강사, 교육 담당자</p><p><b>준비물</b>PC, ChatGPT와 미리캔버스</p></div>
+          <div><b>실습 예시</b><ol><li>가르칠 대상과 시간을 정하고 학습 목표를 한 문장으로 적습니다.</li><li>수업 흐름에 맞춰 슬라이드와 활동지, 퀴즈를 만듭니다.</li><li>직접 수업을 시연하고 피드백을 반영해 설명을 고칩니다.</li></ol></div>
+          <a class="btn add" data-topic="AI 수업 설계와 강의 시연" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/lee-eunyoung.png" alt="이은영">
-          <div class="instructor-card-info">
-            <h4>이은영</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="life biz" name="courses">
+        <summary><span class="category">MOBILE</span><h3>스마트폰으로 만드는 첫 AI 숏폼</h3><span class="outcome">내 사진과 자막이 담긴 짧은 영상</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>시니어, 지역 주민, 소상공인</p><p><b>준비물</b>스마트폰, 직접 촬영한 사진 3장</p></div>
+          <div><b>실습 예시</b><ol><li>스마트폰에서 AI에게 말을 걸고 영상에 쓸 문장을 만듭니다.</li><li>사진 세 장의 순서를 정하고 각 장면에 자막을 더합니다.</li><li>완성한 영상을 휴대폰에 저장하고 공유하는 법을 연습합니다.</li></ol></div>
+          <a class="btn add" data-topic="스마트폰으로 만드는 첫 AI 숏폼" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/yang-hyekyung.png" alt="양혜경">
-          <div class="instructor-card-info">
-            <h4>양혜경</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="career biz work" name="courses">
+        <summary><span class="category">WEB</span><h3>바이브코딩으로 만드는 소개 사이트</h3><span class="outcome">직접 수정할 수 있는 한 페이지 웹사이트</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>대학생, 구직자, 창업자, 기업 실무자</p><p><b>준비물</b>PC, AI 웹 제작 도구, 소개할 프로젝트 자료</p></div>
+          <div><b>실습 예시</b><ol><li>방문자가 알고 싶은 정보와 첫 화면에 넣을 문구를 정합니다.</li><li>AI에 화면 구성을 설명해 소개 페이지를 만듭니다.</li><li>휴대폰 화면에서 글자와 버튼을 점검하고 수정 요청을 작성합니다.</li></ol></div>
+          <a class="btn add" data-topic="바이브코딩으로 만드는 소개 사이트" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/lee-yunkyung.png" alt="이윤경">
-          <div class="instructor-card-info">
-            <h4>이윤경</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
+      </details>
+      <details data-groups="life teach" name="courses">
+        <summary><span class="category">STORY</span><h3>생성형 AI와 함께 쓰는 그림책</h3><span class="outcome">짧은 이야기와 삽화가 담긴 디지털 그림책</span><i class="plus"></i></summary>
+        <div class="curriculum">
+          <div><p><b>추천 대상</b>도서관·문화센터 학습자, 가족, 교원</p><p><b>준비물</b>PC 또는 태블릿, 생성형 AI와 편집 도구</p></div>
+          <div><b>실습 예시</b><ol><li>주인공과 배경을 정하고 이야기를 세 장면으로 나눕니다.</li><li>장면마다 삽화를 만들고 주인공의 모습이 이어지는지 확인합니다.</li><li>글과 그림을 한 페이지씩 배치하고 함께 읽어 봅니다.</li></ol></div>
+          <a class="btn add" data-topic="생성형 AI와 함께 쓰는 그림책" href="#contact">이 강의 문의</a>
         </div>
-        <div class="instructor-card-v2">
-          <img src="images/kim-mina.png" alt="김미나">
-          <div class="instructor-card-info">
-            <h4>김미나</h4>
-            <span>AI 비즈니스 · AI 스마트폰 활용</span>
-          </div>
-        </div>
-        <div class="instructor-card-v2">
-          <img src="images/박홍서.png" alt="박홍서">
-          <div class="instructor-card-info">
-            <h4>박홍서</h4>
-            <span class="instructor-senior-badge"><i class="fas fa-medal"></i> 시니어 명예 강사</span>
-          </div>
-        </div>
+      </details>
+
+    </div>
+    <div class="more-line" data-enter><p>AI 비즈니스 활용 전문가, AI 스마트폰 활용 전문가, 미리캔버스 지도자 과정도 운영합니다.</p>
+      <a href="#contact" data-topic="전문가·지도자 과정" class="line-link add">전문 과정 문의</a>
+    </div>
+    <div class="formats">
+      <div class="formats-head" data-enter><h3>교육 시간에 따른 수업 예시</h3><p>같은 주제도 시간과 목표에 맞춰 다르게 구성합니다.</p></div>
+      <div class="format-list">
+        <article data-enter><h3><b>60</b>분 특강</h3><p>처음 쓰는 AI 도구 한 가지에 집중합니다. 회의 메모를 넣고 핵심 결정 사항을 뽑는 방법을 익힙니다.</p></article>
+        <article data-enter><h3><b>2–3</b>시간 워크숍</h3><p>한 가지 결과물을 완성합니다. 메모를 보고서로 정리하고 원문과 대조해 수치와 담당자를 검토합니다.</p></article>
+        <article data-enter><h3><b>다회차</b> 정규 과정</h3><p>첫 시간에 만든 보고서 양식을 현장에서 써 봅니다. 다음 수업에서 피드백을 받아 팀의 업무에 맞게 고칩니다.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- Stats Section - Glowing Dashboard -->
-  <section class="section section-stats" id="stats">
-    <div class="stats-bg-pattern"></div>
-    <div class="container">
-      <div class="section-header section-header-light">
-        <span class="section-chip section-chip-light"><i class="fas fa-chart-line"></i> Achievements</span>
-        <h2 class="section-title">활동 <span class="gradient-text-light">성과</span></h2>
-        <p class="section-subtitle">데이터로 증명하는 교육의 가치</p>
+  <section id="records" class="mist" aria-labelledby="records-title">
+    <div class="frame block archive">
+      <div class="section-head">
+        <div><p class="label" data-enter>Field Notes</p><h2 id="records-title" data-enter>모두잇 <strong>출강 기록</strong></h2></div>
+        <a href="https://modoit-reviews.modoit2022.chatgpt.site/" class="btn add" target="_blank" rel="noopener">후기 사이트 전체 보기</a>
       </div>
-      <div class="stats-dashboard">
-        <div class="stats-row">
-          <div class="stat-glass">
-            <div class="stat-icon-bg"><i class="fas fa-face-smile"></i></div>
-            <div class="stat-value">98.5<span>%</span></div>
-            <div class="stat-name">전체 만족도</div>
-            <div class="stat-bar"><div class="stat-bar-fill" style="width:98.5%"></div></div>
-          </div>
-          <div class="stat-glass">
-            <div class="stat-icon-bg"><i class="fas fa-star"></i></div>
-            <div class="stat-value">4.9<span>/5</span></div>
-            <div class="stat-name">평균 평점</div>
-            <div class="stat-bar"><div class="stat-bar-fill" style="width:98%"></div></div>
-          </div>
-          <div class="stat-glass">
-            <div class="stat-icon-bg"><i class="fas fa-rotate-right"></i></div>
-            <div class="stat-value">95<span>%</span></div>
-            <div class="stat-name">재수강률</div>
-            <div class="stat-bar"><div class="stat-bar-fill" style="width:95%"></div></div>
-          </div>
-          <div class="stat-glass">
-            <div class="stat-icon-bg"><i class="fas fa-share-nodes"></i></div>
-            <div class="stat-value">92<span>%</span></div>
-            <div class="stat-name">추천율</div>
-            <div class="stat-bar"><div class="stat-bar-fill" style="width:92%"></div></div>
-          </div>
+      <div class="record-tools">
+        <div role="group" aria-label="기관 유형 선택" class="types">
+          <button data-kind="all" aria-pressed="true">전체</button>
+          <button data-kind="office" aria-pressed="false">공공·복지기관</button>
+          <button data-kind="school" aria-pressed="false">학교·대학</button>
+          <button data-kind="business" aria-pressed="false">기업·경제단체</button>
         </div>
-        <div class="partners-row">
-          <div class="partner-glass">
-            <div class="partner-num">75<span>+</span></div>
-            <div class="partner-name">협력기관</div>
-          </div>
-          <div class="partner-glass">
-            <div class="partner-num">20<span>+</span></div>
-            <div class="partner-name">교육청</div>
-          </div>
-          <div class="partner-glass">
-            <div class="partner-num">25<span>+</span></div>
-            <div class="partner-name">대학교</div>
-          </div>
-          <div class="partner-glass">
-            <div class="partner-num">3,000<span>+</span></div>
-            <div class="partner-name">수료생</div>
-          </div>
+        <div class="search-tools">
+          <select id="year" aria-label="게시 연도 선택"><option value="">전체 연도</option></select>
+          <label class="searchbox"><span class="sr">기관명 또는 주제 검색</span><input type="search" id="query" maxlength="80" placeholder="기관명 또는 주제 검색"></label>
         </div>
+      </div>
+      <div class="record-info"><p id="match" role="status"></p><span id="sync-status">게시일 기준 · 최신순</span></div>
+      <div id="entries" aria-label="출강 기록 목록" tabindex="-1"></div>
+      <div id="pages" role="group" aria-label="출강 기록 페이지"></div>
+      <noscript><p>전체 보기에서 모두잇의 강의 후기와 현장 기록을 확인하실 수 있습니다.</p></noscript>
+    </div>
+  </section>
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="frame block">
+      <div class="section-head">
+        <div><p class="label" data-enter>Selected Cases</p><h2 id="cases-title" data-enter>수업에서 <strong>무엇을 만들었을까요?</strong></h2></div>
+        <a data-enter class="btn add" target="_blank" rel="noopener" href="https://blog.naver.com/sujung_world">강사 블로그 보기</a>
+      </div>
+      <div class="case-grid">
+        <article data-enter>
+          <a class="case-link" href="https://aipublicjournal.com/articles/seongnam-ai-product-detail-workshop-2026-08-27" target="_blank" rel="noopener">
+            <div class="image"><img loading="lazy" src="assets/seongnam.webp" width="1050" height="634" alt="성남산업진흥원 대강당에서 진행한 마케팅 수업"></div>
+            <div class="caption"><span>성남시 · 경기테크노파크</span><time datetime="2026-08-25">2026.08.25</time></div>
+            <h3>내 상품의 강점을 담은 상세페이지</h3>
+            <p>중소기업 담당자와 소상공인이 고객에게 가장 먼저 알릴 장점을 골랐습니다. AI로 제품 이미지를 만들고 미리캔버스에서 상세페이지와 카드뉴스로 편집했습니다.</p>
+            <span class="line-link add">수업 기사 읽기</span>
+          </a>
+        </article>
+        <article data-enter>
+          <a class="case-link" href="https://aipublicjournal.com/articles/korea-disabled-employment-ai-instructor-training-2026-10-08" target="_blank" rel="noopener">
+            <div class="image"><img loading="lazy" src="assets/guro.webp" width="1050" height="788" alt="구로디지털훈련센터 AI 강사역량 과정 실습실"></div>
+            <div class="caption"><span>한국장애인고용공단 구로디지털훈련센터</span><time datetime="2026-09-29">2026.09.29</time></div>
+            <h3>강의안부터 15분 수업 시연까지</h3>
+            <p>교사와 강사를 꿈꾸는 장애인 구직자들이 직접 과목을 골랐습니다. ChatGPT와 미리캔버스로 강의안, 활동지, 퀴즈를 만들고 마지막 날 수업을 시연했습니다.</p>
+            <span class="line-link add">수업 기사 읽기</span>
+          </a>
+        </article>
+        <article data-enter>
+          <a class="case-link" href="https://aipublicjournal.com/articles/modoit-hanwha-galleria-ai-classes-2026-h1" target="_blank" rel="noopener">
+            <div class="image poster"><img loading="lazy" src="assets/galleria.webp" width="743" height="743" alt="한화갤러리아와 모두잇의 2026년 봄 AI 클래스 안내 포스터"></div>
+            <div class="caption"><span>한화갤러리아 문화센터 4개 지점</span><span>2026 상반기</span></div>
+            <h3>어른의 사업계획서, 어린이의 동화책</h3>
+            <p>대전·천안·광교·진주 문화센터에서 연령별로 주제를 달리했습니다. 성인은 사업 아이디어를 발표자료로 정리하고, 어린이는 직접 지은 이야기에 그림을 더했습니다.</p>
+            <span class="line-link add">수업 기사 읽기</span>
+          </a>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- Partners Section - 출강 & 협력기관 -->
-  <section class="section section-partners" id="partners">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-handshake"></i> Partners</span>
-        <h2 class="section-title">출강 & <span class="gradient-text">협력기관</span></h2>
-        <p class="section-subtitle">전국 교육청, 대학교, 공공기관과 함께 AI 교육의 가치를 실현합니다</p>
-      </div>
-
-      <!-- Partner Categories -->
-      <div class="partner-categories">
-        <div class="partner-category-card">
-          <div class="partner-category-icon"><i class="fas fa-landmark"></i></div>
-          <div class="partner-category-num">20<span>+</span></div>
-          <h4>교육청 & 공공기관</h4>
-          <p>전국 교육청 및 공공기관과의 협력</p>
-        </div>
-        <div class="partner-category-card">
-          <div class="partner-category-icon"><i class="fas fa-university"></i></div>
-          <div class="partner-category-num">25<span>+</span></div>
-          <h4>대학교 & 연구기관</h4>
-          <p>대학교 및 연구기관과의 교육 협업</p>
-        </div>
-        <div class="partner-category-card">
-          <div class="partner-category-icon"><i class="fas fa-people-group"></i></div>
-          <div class="partner-category-num">30<span>+</span></div>
-          <h4>지역사회 & 복지기관</h4>
-          <p>지역사회 기관과의 포용적 교육 실현</p>
-        </div>
-      </div>
-
-      <!-- Partner Marquee -->
-      <div class="partner-marquee-wrapper">
-        <div class="section-header" style="margin-bottom: 24px;">
-          <span class="section-chip"><i class="fas fa-building"></i> Major Partners</span>
-          <h2 class="section-title">주요 <span class="gradient-text">협력기관</span> <span class="partner-count">69개</span></h2>
-        </div>
-        <!-- Row 1: Left to Right -->
-        <div class="partner-marquee">
-          <div class="partner-marquee-track">
-            <span class="partner-tag">서울특별시교육청</span>
-            <span class="partner-tag">수원교육지원청</span>
-            <span class="partner-tag">대전교육청</span>
-            <span class="partner-tag">충청남도교육청</span>
-            <span class="partner-tag">서울교육청 교육연수원</span>
-            <span class="partner-tag">충청남도교육청 남부평생교육원</span>
-            <span class="partner-tag">단국대학교</span>
-            <span class="partner-tag">충남대학교</span>
-            <span class="partner-tag">대전대학교</span>
-            <span class="partner-tag">충남대학교 소프트웨어 사업단</span>
-            <span class="partner-tag">충남대학교 평생교육원</span>
-            <span class="partner-tag">KDI 한국개발연구원</span>
-            <span class="partner-tag">충북자치연수원</span>
-            <span class="partner-tag">국민권익위원회 청렴연수원</span>
-            <span class="partner-tag">한국능률협회</span>
-            <span class="partner-tag">신용보증재단</span>
-            <span class="partner-tag">경기지식재산센터</span>
-            <span class="partner-tag">대전 선거관리위원회</span>
-            <span class="partner-tag">농협중앙회</span>
-            <span class="partner-tag">남양주농업기술센터</span>
-            <span class="partner-tag">남대전농협</span>
-            <span class="partner-tag">대한장애인체육회</span>
-            <span class="partner-tag">한화 갤러리아</span>
-            <!-- duplicate for seamless loop -->
-            <span class="partner-tag">서울특별시교육청</span>
-            <span class="partner-tag">수원교육지원청</span>
-            <span class="partner-tag">대전교육청</span>
-            <span class="partner-tag">충청남도교육청</span>
-            <span class="partner-tag">서울교육청 교육연수원</span>
-            <span class="partner-tag">충청남도교육청 남부평생교육원</span>
-            <span class="partner-tag">단국대학교</span>
-            <span class="partner-tag">충남대학교</span>
-            <span class="partner-tag">대전대학교</span>
-            <span class="partner-tag">충남대학교 소프트웨어 사업단</span>
-            <span class="partner-tag">충남대학교 평생교육원</span>
-            <span class="partner-tag">KDI 한국개발연구원</span>
-            <span class="partner-tag">충북자치연수원</span>
-            <span class="partner-tag">국민권익위원회 청렴연수원</span>
-            <span class="partner-tag">한국능률협회</span>
-            <span class="partner-tag">신용보증재단</span>
-            <span class="partner-tag">경기지식재산센터</span>
-            <span class="partner-tag">대전 선거관리위원회</span>
-            <span class="partner-tag">농협중앙회</span>
-            <span class="partner-tag">남양주농업기술센터</span>
-            <span class="partner-tag">남대전농협</span>
-            <span class="partner-tag">대한장애인체육회</span>
-            <span class="partner-tag">한화 갤러리아</span>
-          </div>
-        </div>
-        <!-- Row 2: Right to Left -->
-        <div class="partner-marquee partner-marquee-reverse">
-          <div class="partner-marquee-track">
-            <span class="partner-tag">롯데백화점</span>
-            <span class="partner-tag">수원 장안구청</span>
-            <span class="partner-tag">수원 팔달구청</span>
-            <span class="partner-tag">안산시청</span>
-            <span class="partner-tag">공주시청</span>
-            <span class="partner-tag">부여노인종합복지관</span>
-            <span class="partner-tag">정림사회복지관</span>
-            <span class="partner-tag">대전 보육지원센터</span>
-            <span class="partner-tag">대전 육아종합지원센터</span>
-            <span class="partner-tag">대전 NGO 지역아동센터</span>
-            <span class="partner-tag">부천시장애인부모회</span>
-            <span class="partner-tag">청양군청소년방과후아카데미</span>
-            <span class="partner-tag">유소년교육연구소</span>
-            <span class="partner-tag">충청북도자원봉사센터</span>
-            <span class="partner-tag">충북단재교육연수원</span>
-            <span class="partner-tag">대전학생교육문화원</span>
-            <span class="partner-tag">대전시민대학</span>
-            <span class="partner-tag">충남인재육성진흥원</span>
-            <span class="partner-tag">음성군 평생학습관</span>
-            <span class="partner-tag">대전청년내일센터</span>
-            <span class="partner-tag">대전일자리경제진흥원</span>
-            <span class="partner-tag">대전 신용보증재단</span>
-            <!-- duplicate for seamless loop -->
-            <span class="partner-tag">롯데백화점</span>
-            <span class="partner-tag">수원 장안구청</span>
-            <span class="partner-tag">수원 팔달구청</span>
-            <span class="partner-tag">안산시청</span>
-            <span class="partner-tag">공주시청</span>
-            <span class="partner-tag">부여노인종합복지관</span>
-            <span class="partner-tag">정림사회복지관</span>
-            <span class="partner-tag">대전 보육지원센터</span>
-            <span class="partner-tag">대전 육아종합지원센터</span>
-            <span class="partner-tag">대전 NGO 지역아동센터</span>
-            <span class="partner-tag">부천시장애인부모회</span>
-            <span class="partner-tag">청양군청소년방과후아카데미</span>
-            <span class="partner-tag">유소년교육연구소</span>
-            <span class="partner-tag">충청북도자원봉사센터</span>
-            <span class="partner-tag">충북단재교육연수원</span>
-            <span class="partner-tag">대전학생교육문화원</span>
-            <span class="partner-tag">대전시민대학</span>
-            <span class="partner-tag">충남인재육성진흥원</span>
-            <span class="partner-tag">음성군 평생학습관</span>
-            <span class="partner-tag">대전청년내일센터</span>
-            <span class="partner-tag">대전일자리경제진흥원</span>
-            <span class="partner-tag">대전 신용보증재단</span>
-          </div>
-        </div>
-        <!-- Row 3: Left to Right (slower) -->
-        <div class="partner-marquee partner-marquee-slow">
-          <div class="partner-marquee-track">
-            <span class="partner-tag">예산도서관</span>
-            <span class="partner-tag">정일도서관</span>
-            <span class="partner-tag">부여도서관</span>
-            <span class="partner-tag">공주도서관</span>
-            <span class="partner-tag">보령도서관</span>
-            <span class="partner-tag">유구도서관</span>
-            <span class="partner-tag">청양도서관</span>
-            <span class="partner-tag">평택도서관</span>
-            <span class="partner-tag">어은책마을 도서관</span>
-            <span class="partner-tag">노은 작은도서관</span>
-            <span class="partner-tag">진산 도서관</span>
-            <span class="partner-tag">홍산중학교</span>
-            <span class="partner-tag">함평 충현중학교</span>
-            <span class="partner-tag">쌘뽈여자중학교</span>
-            <span class="partner-tag">대전호수초등학교</span>
-            <span class="partner-tag">(주)미리캔버스</span>
-            <span class="partner-tag">롯데마트 대덕점</span>
-            <span class="partner-tag">썬스퀘어 웰니스센터&amp;키친</span>
-            <span class="partner-tag">모두익연구소</span>
-            <span class="partner-tag">CEO저널</span>
-            <span class="partner-tag">프로보에듀</span>
-            <span class="partner-tag">제주환경교육네트워크</span>
-            <span class="partner-tag">공간 CCC</span>
-            <span class="partner-tag">지식 크레파스</span>
-            <!-- duplicate for seamless loop -->
-            <span class="partner-tag">예산도서관</span>
-            <span class="partner-tag">정일도서관</span>
-            <span class="partner-tag">부여도서관</span>
-            <span class="partner-tag">공주도서관</span>
-            <span class="partner-tag">보령도서관</span>
-            <span class="partner-tag">유구도서관</span>
-            <span class="partner-tag">청양도서관</span>
-            <span class="partner-tag">평택도서관</span>
-            <span class="partner-tag">어은책마을 도서관</span>
-            <span class="partner-tag">노은 작은도서관</span>
-            <span class="partner-tag">진산 도서관</span>
-            <span class="partner-tag">홍산중학교</span>
-            <span class="partner-tag">함평 충현중학교</span>
-            <span class="partner-tag">쌘뽈여자중학교</span>
-            <span class="partner-tag">대전호수초등학교</span>
-            <span class="partner-tag">(주)미리캔버스</span>
-            <span class="partner-tag">롯데마트 대덕점</span>
-            <span class="partner-tag">썬스퀘어 웰니스센터&amp;키친</span>
-            <span class="partner-tag">모두익연구소</span>
-            <span class="partner-tag">CEO저널</span>
-            <span class="partner-tag">프로보에듀</span>
-            <span class="partner-tag">제주환경교육네트워크</span>
-            <span class="partner-tag">공간 CCC</span>
-            <span class="partner-tag">지식 크레파스</span>
-          </div>
-        </div>
+  <section class="dark people" id="people" aria-labelledby="people-title">
+    <div id="instructors" class="frame bio">
+      <img data-enter class="portrait" src="assets/okkyung.webp" width="680" height="558" alt="모두잇 박옥경 대표강사" loading="lazy">
+      <div>
+        <p class="label" data-enter>Instructors</p>
+        <h2 id="people-title" data-enter><strong>박옥경</strong> 대표강사</h2>
+        <p class="role" data-enter>모두잇(주) 대표 · 모두잇미래교육진흥협회장</p>
+        <p class="profile" data-enter>서울특별시교육청 교육연수원에서 교직원을, 한화갤러리아 문화센터에서 성인과 어린이를 만나 왔습니다. 생성형 AI와 미리캔버스를 활용해 수강생이 자신의 업무와 수업에 필요한 자료를 직접 만들도록 돕습니다.</p>
+        <ul class="credits" data-enter><li>웹 PM·디자인 경력 16년 (보건복지부 프로젝트 포함)</li><li>미리캔버스 공인 강사 1기</li><li>CEO저널 AI 칼럼니스트</li><li>《미리캔버스와 챗GPT로 일잘러 되기》 공저</li></ul>
+        <button class="btn add" data-open="team-dialog">함께하는 강사진</button>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials Section -->
-  <section class="section" id="testimonials">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-quote-left"></i> Reviews</span>
-        <h2 class="section-title">수강생 <span class="gradient-text">후기</span></h2>
-        <p class="section-subtitle">교육 현장에서 전해지는 변화의 목소리</p>
-      </div>
-      <div class="testimonial-stats-bar">
-        <div class="testimonial-stat-item">
-          <span class="testimonial-stat-num">3,000+</span>
-          <span class="testimonial-stat-label">누적 수강생</span>
-        </div>
-        <div class="testimonial-stat-item">
-          <div class="testimonial-stat-stars">
-            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-          </div>
-          <span class="testimonial-stat-label">평균 4.9 / 5.0</span>
-        </div>
-        <div class="testimonial-stat-item">
-          <span class="testimonial-stat-num">98.5%</span>
-          <span class="testimonial-stat-label">수강생 만족도</span>
-        </div>
-        <div class="testimonial-stat-item">
-          <span class="testimonial-stat-num">75+</span>
-          <span class="testimonial-stat-label">출강 기관 수</span>
-        </div>
-      </div>
-
-      <div class="testimonials-masonry">
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "처음엔 AI가 너무 어려웠는데, 선생님이 천천히 알려주셔서 이제 ChatGPT로 손자 생일카드도 만들어요. 정말 감사합니다!"
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">김</div>
-            <div>
-              <strong>김○○</strong>
-              <span>시니어 AI 과정 수강생</span>
-            </div>
+  <section class="frame block resources" id="library" aria-labelledby="library-title">
+    <div class="tools-intro">
+      <p class="label" data-enter>Learning Lab</p>
+      <h2 data-enter>직접 써 보는 <strong>모두잇 도구</strong></h2>
+      <article class="experiences">
+        <a class="preview-tool" data-enter href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener" aria-label="모두잇의 AI교실 열기"><img width="1340" height="860" src="assets/classroom-site.jpg" loading="lazy" alt="모두잇 AI교실의 수업 추천과 프롬프트 만들기 화면"></a>
+        <div data-enter>
+          <h3>모두잇의 AI교실</h3>
+          <p>지금 내게 맞는 수업을 찾아보세요. 실습 자료와 영상 수업을 골라 보고, 프롬프트 만들기와 7일 도전에 참여할 수 있습니다.</p>
+          <div class="tool-links">
+            <a class="btn solid add" href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener">AI교실 입장</a>
+            <a class="line-link add" href="https://modooit-ai-first.modoit2022.chatgpt.site/assessment" target="_blank" rel="noopener">내게 맞는 수업 찾기</a>
           </div>
         </div>
-
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "ChatGPT와 미리캔버스로 업무 효율이 3배 이상 향상됐어요. 실무에 바로 적용할 수 있어서 정말 유익했습니다."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">이</div>
-            <div>
-              <strong>이○○</strong>
-              <span>AI 비즈니스 과정 수강생</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "70이 넘어서 AI를 배우기 시작했는데, 이제는 제가 동네 어르신들에게 알려드려요. 배움에는 나이가 없다고 느꼈습니다."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">정</div>
-            <div>
-              <strong>정○○</strong>
-              <span>스마트폰 활용 과정 수강생</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "스마트폰으로 영상 편집까지 할 수 있게 될 줄 몰랐어요. 수업 후 유튜브 채널을 개설했는데 벌써 구독자가 500명이 넘었습니다!"
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">박</div>
-            <div>
-              <strong>박○○</strong>
-              <span>AI 스마트폰 활용 과정 수강생</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "미리캔버스 지도자 자격증을 취득한 후 문화센터에서 강의를 시작하게 됐어요. 제 인생의 새로운 전환점이 되었습니다."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">최</div>
-            <div>
-              <strong>최○○</strong>
-              <span>미리캔버스 지도자 과정 수강생</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="testimonial-glass">
-          <div class="testimonial-top">
-            <div class="testimonial-stars">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-            <i class="fas fa-quote-right testimonial-quote-icon"></i>
-          </div>
-          <blockquote>
-            "소상공인으로서 마케팅이 항상 고민이었는데, AI 비즈니스 과정에서 배운 것들로 블로그와 SNS 콘텐츠를 직접 만들고 있어요. 매출이 눈에 띄게 올랐습니다."
-          </blockquote>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">한</div>
-            <div>
-              <strong>한○○</strong>
-              <span>AI 비즈니스 과정 수강생</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="testimonial-cta">
-        <a href="reviews.html" class="btn btn-glow">
-          <span>수강생 후기 전체 보기</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="https://blog.naver.com/sujung_world" target="_blank" rel="noopener" class="btn btn-glass" style="margin-left:12px;">
-          <span>출강기록 더 보기</span>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
+      </article>
     </div>
-  </section>
-
-  <!-- Contact Section - Compact -->
-  <section class="section section-contact" id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-chip"><i class="fas fa-paper-plane"></i> Contact</span>
-        <h2 class="section-title">교육 상담 및 문의</h2>
-        <p class="section-subtitle">프로그램 안내부터 수강 신청까지, 편하게 연락 주세요.</p>
+    <div class="split">
+      <div>
+        <p class="label" data-enter>Library</p>
+        <h2 id="library-title" data-enter>먼저 해 보는<br><strong>AI 실습</strong></h2>
+        <p class="muted" data-enter>예시를 열고 프롬프트를 복사해 ChatGPT나 Gemini에 붙여넣어 보세요. 수업에서 어떤 과정을 거쳐 결과물을 만드는지 미리 경험할 수 있습니다.</p>
+        <a class="btn add" data-enter href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener">유튜브 강의 보기</a>
       </div>
-      <div class="contact-compact">
-        <div class="contact-row">
-          <a href="tel:010-9376-8061" class="contact-pill">
-            <div class="contact-pill-icon"><i class="fas fa-phone"></i></div>
-            <div><span>전화 문의</span><strong>010-9376-8061</strong></div>
-          </a>
-          <a href="mailto:anais0305@naver.com" class="contact-pill">
-            <div class="contact-pill-icon"><i class="fas fa-envelope"></i></div>
-            <div><span>이메일</span><strong>anais0305@naver.com</strong></div>
-          </a>
-          <div class="contact-pill">
-            <div class="contact-pill-icon"><i class="fas fa-clock"></i></div>
-            <div><span>운영시간</span><strong>평일 09:00 - 18:00</strong></div>
-          </div>
-        </div>
-        <div class="contact-btn-row">
-          <a href="https://open.kakao.com/o/s6vueyOg" target="_blank" rel="noopener" class="btn btn-kakao-main">
-            <i class="fas fa-comment"></i>
-            <span>카카오톡 오픈채팅 문의하기</span>
-          </a>
-          <a href="https://open.kakao.com/o/g5r1uQsf" target="_blank" rel="noopener" class="btn btn-kakao-group">
-            <i class="fas fa-users"></i>
-            <span>협회 단톡방 참여</span>
-          </a>
-        </div>
-        <div class="contact-socials-row">
-          <a href="https://www.instagram.com/sujung_world/" target="_blank" rel="noopener" aria-label="인스타그램"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener" aria-label="유튜브"><i class="fab fa-youtube"></i></a>
-          <a href="https://www.threads.com/@sujung_world" target="_blank" rel="noopener" aria-label="스레드"><i class="fab fa-threads"></i></a>
-          <a href="https://blog.naver.com/sujung_world" target="_blank" rel="noopener" aria-label="블로그"><i class="fas fa-blog"></i></a>
+      <div class="practice" data-enter>
+        <button data-example="brief"><span><small>업무 문서</small>회의 메모로 한 장짜리 보고서 쓰기</span><i class="plus"></i></button>
+        <button data-example="shop"><span><small>홍보 콘텐츠</small>신제품 소개를 카드뉴스 3장으로 만들기</span><i class="plus"></i></button>
+        <button data-example="lesson"><span><small>강의 설계</small>스마트폰 입문 수업의 활동지 짜기</span><i class="plus"></i></button>
+        <div class="book">
+          <img src="assets/book.webp" alt="미리캔버스와 챗GPT로 일잘러 되기 표지" width="850" height="1200" loading="lazy">
+          <div><small>모두잇 강사진의 책</small><h3>미리캔버스와 챗GPT로 일잘러 되기</h3><p>박옥경 · 박현진 · 심숙경 공저</p><a href="https://www.yes24.com/product/goods/143640828" target="_blank" rel="noopener" class="line-link add">도서 살펴보기</a></div>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="/" class="footer-logo-link">
-            <img src="images/logo.png" alt="MFEPA 로고" class="footer-logo">
-            <span>MFEPA</span>
-          </a>
-          <p class="footer-tagline">모두잇미래교육진흥협회<br>AI 교육으로 포용적 디지털 사회를 만듭니다.</p>
-        </div>
-        <div class="footer-links">
-          <div class="footer-col">
-            <h4>바로가기</h4>
-            <ul>
-              <li><a href="#about">협회소개</a></li>
-              <li><a href="#programs">강의프로그램</a></li>
-              <li><a href="#instructors">강사소개</a></li>
-              <li><a href="#contact">문의하기</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>프로그램</h4>
-            <ul>
-              <li><a href="#programs">AI 비즈니스 전문가</a></li>
-              <li><a href="#programs">AI 스마트폰 전문가</a></li>
-              <li><a href="#programs">미리캔버스 지도자</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>연락처</h4>
-            <ul>
-              <li><a href="tel:010-9376-8061">010-9376-8061</a></li>
-              <li><a href="mailto:anais0305@naver.com">anais0305@naver.com</a></li>
-              <li>평일 09:00 - 18:00</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 모두잇미래교육진흥협회 (MFEPA). All rights reserved.</p>
+  <section id="faq" class="frame" aria-labelledby="faq-title">
+    <div class="split faq">
+      <div><p class="label" data-enter>FAQ</p><h2 id="faq-title" data-enter>강의 전 <strong>자주 묻는 질문</strong></h2></div>
+      <div class="questions" data-enter>
+        <details><summary>주제나 날짜를 정하기 전에도 문의할 수 있나요?<i class="plus"></i></summary><p>네. 누가 참여하는지, 강의 후 어떤 일을 직접 해 보고 싶은지 알려주세요. 예를 들어 “신입 직원 20명이 회의록을 혼자 작성하면 좋겠어요” 정도면 충분합니다.</p></details>
+        <details><summary>AI를 처음 쓰는 분들도 참여할 수 있나요?<i class="plus"></i></summary><p>처음 쓰는 분들은 로그인과 첫 질문부터 시작할 수 있습니다. 참여자의 사용 경험과 연령대, 사용 가능한 기기를 알려주시면 실습 분량과 속도를 조정합니다.</p></details>
+        <details><summary>노트북과 유료 AI 계정이 꼭 필요한가요?<i class="plus"></i></summary><p>사진과 짧은 영상은 스마트폰으로도 실습할 수 있습니다. 문서 작성과 웹사이트 제작에는 PC를 권합니다. 계정과 유료 기능이 필요한지는 선택한 도구에 따라 달라집니다.</p></details>
+        <details><summary>한 번의 특강과 여러 회차 수업은 어떻게 다른가요?<i class="plus"></i></summary><p>특강은 보고서 한 장처럼 한 가지 과제를 정해 함께 완성합니다. 여러 회차에서는 초안을 만든 뒤 직접 활용해 보고, 다음 시간에 피드백을 받아 수정할 수 있습니다.</p></details>
+        <details><summary>기관에서 쓰는 자료로 실습할 수 있나요?<i class="plus"></i></summary><p>가능합니다. 예를 들어 평생교육원에서는 수강생 모집 공고를, 기업에서는 주간 업무 보고서를 실습 과제로 삼을 수 있습니다. 개인정보와 내부 정보는 지우고 공유 가능한 예시를 준비해 주세요.</p></details>
+        <details><summary>강의료와 견적은 어떻게 문의하나요?<i class="plus"></i></summary><p>예상 인원, 지역 또는 온라인 진행 여부, 희망 시간과 횟수를 알려주세요. 예산 범위나 필요한 서류가 있다면 함께 적어 주세요. 일정과 실습 조건을 확인해 협의합니다.</p></details>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <!-- Back to Top -->
-  <button class="back-to-top" id="backToTop" aria-label="맨 위로">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <script src="script.js"></script>
+  <section id="contact" class="contact" tabindex="-1" aria-labelledby="contact-title">
+    <div class="frame contact-grid">
+      <div class="contact-intro">
+        <p class="label">Contact · 2027</p>
+        <h2 id="contact-title">강의 <strong>문의</strong></h2>
+        <div id="lecture-info">
+          <p>어떤 분들을 위한 수업인지 알려주세요.<br>일정이나 인원은 나중에 정하셔도 됩니다.</p>
+          <details>
+            <summary>출강 시간과 견적 안내<i class="plus" aria-hidden="true"></i></summary>
+            <p>60분 강연, 2~3시간 실습, 여러 회차 과정, 회사별 맞춤까지. 청중의 업무에 맞춘 예시로 준비합니다. 회차·인원에 따라 견적을 드립니다.</p>
+          </details>
+        </div>
+        <div id="coaching-info" hidden>
+          <p>진단 상담 2시간 · 20만 원<br>AI 1:1 코칭 총 8시간 · 120만 원</p>
+          <p class="credit">상담을 받으신 분은 상담비 20만 원을 빼 드려요.</p>
+          <details>
+            <summary>진단 상담과 코칭 진행 방법<i class="plus" aria-hidden="true"></i></summary>
+            <p><b>① 진단 상담</b> 내 사업이 검색·AI 답변·AI 비서에게 지금 어떻게 보이는지 같이 점검하고, 무엇을 만들지, 어떤 도구가 맞는지 정합니다.</p>
+            <p><b>② AI 1:1 코칭</b> 정한 것을 직접 만들고 모두잇이 옆에서 동행합니다. 일정은 상담 후 조율합니다.</p>
+          </details>
+        </div>
+      </div>
+      <div class="contact-panel">
+        <form id="brief" aria-label="문의 작성" method="post" autocomplete="off">
+          <div class="modes full" role="radiogroup" aria-label="문의 유형">
+            <label><input type="radio" name="kind" value="lecture" checked><span>출강·특강</span></label>
+            <label><input type="radio" name="kind" value="coaching"><span>AI 1:1 코칭</span></label>
+          </div>
+          <label class="entry"><span id="org-label">기관명 또는 성함</span><input name="org" maxlength="64" placeholder="예) 모두잇 교육팀" required></label>
+          <label class="entry">회신 연락처<input name="reply" maxlength="100" placeholder="전화번호 또는 이메일" required></label>
+          <label class="entry full" data-lecture>희망 주제<select name="topic">
+            <option>맞춤 강의 상담</option>
+            <option>AI로 정리하는 회의록과 보고서</option>
+            <option>코덱스 활용법</option>
+            <option>클로드 코드 활용법</option>
+            <option>미리캔버스와 AI로 만드는 발표자료</option>
+            <option>우리 상품 상세페이지와 카드뉴스</option>
+            <option>AI 수업 설계와 강의 시연</option>
+            <option>스마트폰으로 만드는 첫 AI 숏폼</option>
+            <option>바이브코딩으로 만드는 소개 사이트</option>
+            <option>생성형 AI와 함께 쓰는 그림책</option>
+            <option>전문가·지도자 과정</option>
+            <option>기타 교육 및 협업</option>
+          </select></label>
+          <label class="entry full">문의 내용<textarea name="request" rows="3" maxlength="1200" placeholder="예) 직원 20명을 대상으로 AI 보고서 작성 실습을 하고 싶습니다." required></textarea></label>
+          <label class="sr" aria-hidden="true">웹사이트<input name="website" autocomplete="off" tabindex="-1"></label>
+          <label class="consent full"><input type="checkbox" name="consent" value="yes" required>문의 접수와 답변을 위한 개인정보 수집·이용에 동의합니다.</label>
+          <button id="send-inquiry" type="submit" class="btn solid full">문의하기</button>
+          <p id="feedback" class="full" role="status"></p>
+        </form>
+        <div class="confirmation" hidden role="status" tabindex="-1">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="M14 24l7 7 14-15"/></svg>
+          <h3>문의가 접수되었습니다.</h3>
+          <p>남겨주신 연락처로 답변드리겠습니다.</p>
+          <p id="receipt"></p>
+          <button class="line-link" type="button" id="another">새 문의 작성하기</button>
+        </div>
+      </div>
+      <div class="channels">
+        <div><a href="tel:01093768061">010-9376-8061</a><span>평일 09:00–18:00</span></div>
+        <div><a href="mailto:anais0305@naver.com">anais0305@naver.com</a><a href="https://open.kakao.com/o/s6vueyOg" target="_blank" rel="noopener">카카오톡 상담 ↗</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="frame">
+  <div><a class="brand" href="#top"><img src="assets/modoit.png" width="510" height="267" alt="모두잇 MODOIT"></a><p>모두잇(주) · 모두잇미래교육진흥협회</p></div>
+  <div class="footer-links">
+    <a href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener">AI교실</a>
+    <a href="reviews.html">수강생 후기</a>
+    <a href="https://blog.naver.com/sujung_world" target="_blank" rel="noopener">블로그</a>
+    <a href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener">유튜브</a>
+    <a href="https://www.instagram.com/sujung_world/" target="_blank" rel="noopener">인스타그램</a>
+    <a href="#top">맨 위로</a>
+  </div>
+</footer>
+<a id="float" href="https://open.kakao.com/o/s6vueyOg" aria-label="카카오톡 상담 새 창 열기" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="19" height="19" aria-hidden="true"><path d="M21 11c0 4.3-4.1 7.8-9 7.8-.85 0-1.65-.06-2.4-.26L5 21l.98-4.2A7.45 7.45 0 0 1 3 11c0-4.3 4.1-7.7 9-7.7s9 3.4 9 7.7Z"/></svg>상담하기</a>
+<dialog id="team-dialog" aria-labelledby="team-head">
+  <button class="close" aria-label="닫기"></button><p class="label">Instructors</p>
+  <h2 id="team-head">함께하는 <strong>강사진</strong></h2>
+  <p class="muted">AI 비즈니스와 스마트폰 활용을 가르치는 모두잇 강사진의 주요 출강 이력입니다.</p>
+  <ul class="team">
+    <li><img src="assets/shim.webp" alt="" width="82" height="82"><div><b>심숙경</b><p>국립부경대학교 미래교육원 · 오륙도인생후반전지원센터</p></div></li>
+    <li><img src="assets/joo.webp" alt="" width="82" height="82"><div><b>주은지</b><p>원광대학교 평생교육원 · 논산시청</p></div></li>
+    <li><img src="assets/hae.webp" alt="" width="82" height="82"><div><b>박해경</b><p>부산중앙도서관 · 부산시립구포도서관</p></div></li>
+  </ul>
+  <a class="btn add" href="#contact" data-topic="맞춤 강의 상담">강의 문의</a>
+</dialog>
+<dialog id="exercise" aria-labelledby="example-head">
+  <button class="close" aria-label="닫기"></button>
+  <p class="label">Practice</p>
+  <h2 id="example-head"></h2>
+  <p class="muted">가상 사례를 활용한 실습입니다. 아래 내용을 복사해 AI에 입력하세요.</p>
+  <div id="prompt" tabindex="0"></div>
+  <div class="dialog-actions"><button class="btn solid" id="copy-prompt">프롬프트 복사</button><span role="status"></span></div>
+</dialog>
 </body>
 </html>

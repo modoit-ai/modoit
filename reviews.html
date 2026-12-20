@@ -220,7 +220,7 @@
       transform: translateY(-4px);
     }
     .review-card:hover::before { opacity: 1; }
-    .review-card.hidden { display: none; }
+    .reviews-empty.hidden, .review-card.hidden { display: none; }
     .review-card-top {
       display: flex;
       justify-content: space-between;
@@ -308,7 +308,7 @@
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="nav-container">
-      <a href="/" class="nav-logo">
+      <a href="index.html" class="nav-logo">
         <img src="images/logo.png" alt="MFEPA 로고">
         <span class="nav-brand">MFEPA</span>
       </a>
@@ -316,16 +316,16 @@
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
-        <li><a href="/#about">협회소개</a></li>
-        <li><a href="/#programs">프로그램</a></li>
-        <li><a href="/#instructors">강사진</a></li>
-        <li><a href="/#stats">성과</a></li>
-        <li><a href="/#partners">협력기관</a></li>
-        <li><a href="https://blog.naver.com/sujung_world" target="_blank" rel="noopener">출강기록</a></li>
+        <li><a href="index.html#about">협회소개</a></li>
+        <li><a href="index.html#programs">프로그램</a></li>
+        <li><a href="index.html#instructors">강사진</a></li>
+        <li><a href="index.html#stats">성과</a></li>
+        <li><a href="index.html#partners">협력기관</a></li>
+        <li><a href="index.html#records">출강기록</a></li>
         <li><a href="https://modooit-ai-first.modoit2022.chatgpt.site/" target="_blank" rel="noopener">AI 교실</a></li>
         <li><a href="https://www.youtube.com/@sujung_world" target="_blank" rel="noopener" class="nav-youtube"><i class="fab fa-youtube"></i> 유튜브</a></li>
         <li><a href="reviews.html" class="active">후기</a></li>
-        <li><a href="/#contact" class="nav-cta">문의하기</a></li>
+        <li><a href="index.html#contact" class="nav-cta">문의하기</a></li>
       </ul>
     </div>
   </nav>
@@ -334,7 +334,7 @@
   <section class="reviews-hero">
     <div class="container">
       <nav class="breadcrumb" aria-label="breadcrumb">
-        <a href="/">홈</a>
+        <a href="index.html">홈</a>
         <i class="fas fa-chevron-right"></i>
         <span>수강생 후기</span>
       </nav>
@@ -799,11 +799,11 @@
       <h2>수강 신청 <span class="gradient-text-light">문의하기</span></h2>
       <p>궁금한 점이 있으시면 편하게 연락 주세요</p>
       <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
-        <a href="/#contact" class="btn btn-glow">
+        <a href="index.html#contact" class="btn btn-glow">
           <i class="fas fa-paper-plane"></i>
           <span>교육 상담 문의</span>
         </a>
-        <a href="/" class="btn btn-glass" style="color:var(--white); border-color:rgba(255,255,255,0.2);">
+        <a href="index.html" class="btn btn-glass" style="color:var(--white); border-color:rgba(255,255,255,0.2);">
           <i class="fas fa-home"></i>
           <span>홈으로 돌아가기</span>
         </a>
@@ -816,7 +816,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <a href="/" class="footer-logo-link">
+          <a href="index.html" class="footer-logo-link">
             <img src="images/logo.png" alt="MFEPA 로고" class="footer-logo">
             <span>MFEPA</span>
           </a>
@@ -826,18 +826,18 @@
           <div class="footer-col">
             <h4>바로가기</h4>
             <ul>
-              <li><a href="/#about">협회소개</a></li>
-              <li><a href="/#programs">강의프로그램</a></li>
-              <li><a href="/#instructors">강사소개</a></li>
-              <li><a href="/#contact">문의하기</a></li>
+              <li><a href="index.html#about">협회소개</a></li>
+              <li><a href="index.html#programs">강의프로그램</a></li>
+              <li><a href="index.html#instructors">강사소개</a></li>
+              <li><a href="index.html#contact">문의하기</a></li>
             </ul>
           </div>
           <div class="footer-col">
             <h4>프로그램</h4>
             <ul>
-              <li><a href="/#programs">AI 비즈니스 전문가</a></li>
-              <li><a href="/#programs">AI 스마트폰 전문가</a></li>
-              <li><a href="/#programs">미리캔버스 지도자</a></li>
+              <li><a href="index.html#programs">AI 비즈니스 전문가</a></li>
+              <li><a href="index.html#programs">AI 스마트폰 전문가</a></li>
+              <li><a href="index.html#programs">미리캔버스 지도자</a></li>
             </ul>
           </div>
           <div class="footer-col">
@@ -861,7 +861,7 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <script src="script.js"></script>
+  <script src="review-nav.js"></script>
   <script>
     // Filter functionality
     const filterTabs = document.querySelectorAll('.filter-tab');

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://modoit-reviews.modoit2022.chatgpt.site/archive.js 'sha256-6MITGdBwhEQcqyM2otRsS2XdgAlm0k7irrRA4AtyYjk='; base-uri 'none'; form-action 'none'">
+<title>모두잇 출강 기록 목록</title>
+<script src="https://modoit-reviews.modoit2022.chatgpt.site/archive.js"></script>
+<script>// Read only the publicly published fields inside a sandbox, separate from the contact form.
+'use strict';
+if (parent !== window) {
+  const posts = typeof archive !== 'undefined' && Array.isArray(archive) ? archive : [];
+  parent.postMessage({
+    type: 'modoit:archive',
+    rows: posts.slice(0, 5000).map(({id, date, category, org, title, thumb}) => ({
+      id, date, category, org, title, thumb
+    }))
+  }, '*');
+}
+</script>
+</head><body></body></html>
