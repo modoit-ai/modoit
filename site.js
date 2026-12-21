@@ -83,7 +83,7 @@ if ('IntersectionObserver' in window) {
 
 const partnerSection = one('#partners');
 const partnerToggle = one('.partner-toggle', partnerSection);
-const additionalPartners = all('ul > li:nth-child(n+5)', partnerSection);
+const additionalPartners = all('ul > li:nth-child(n+3)', partnerSection);
 function showPartners(expanded) {
   additionalPartners.forEach(item => { item.hidden = !expanded; });
   partnerToggle.setAttribute('aria-expanded', String(expanded));
