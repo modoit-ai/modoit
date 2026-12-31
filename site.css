@@ -293,8 +293,7 @@ textarea{resize:vertical}
 
 @media(max-width:1120px){
  .topbar{gap:1rem}
- .mast-cta{margin-left:auto}
- #menu{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:40px;height:44px;margin-right:-8px}
+ #menu{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;width:40px;height:44px;margin-left:auto;margin-right:-8px}
  #menu i{height:1.5px;width:23px;background:var(--ink);transition:transform .25s}
  #menu[aria-expanded=true] i:first-child{transform:translateY(6.5px) rotate(45deg)}
  #menu[aria-expanded=true] i:nth-child(2){opacity:0}
