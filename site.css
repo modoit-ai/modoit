@@ -171,6 +171,8 @@ article:first-child img{object-position:43% 50%}
 .faculty h3{border-top:1px solid #ffffff38;padding-top:2rem;font-size:clamp(1.5rem,2.4vw,2rem)}
 .team{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2rem clamp(.85rem,2vw,1.75rem);list-style:none;padding:0;margin:1.65rem 0 2rem}
 .team img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
+.faculty-role{display:inline-block;font-size:.8rem;font-weight:500;letter-spacing:normal;color:#e2d9f7;white-space:nowrap}
+.bio .faculty-role{font-size:1.05rem}
 .team b{display:block;margin-top:.65rem;font-size:1.1rem}
 .team p{color:#e2d9f7;font-size:.875rem;line-height:1.55;margin-top:.15rem}
 @media(max-width:1000px){.team{grid-template-columns:repeat(4,minmax(0,1fr))}}
